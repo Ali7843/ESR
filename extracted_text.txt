@@ -1,0 +1,408 @@
+•
+•
+•
+•
+•
+
+Define what is Hand Hygiene.
+Define what is HH types and explain the difference between them.
+Explain the HH 5 moments.
+Explain the HH technique and duration.
+Demonstrate the HH technique.
+Ask the participant to demonstrate hand hygiene practice and correct any mistakes
+during demonstration.
+
+2- Personal Protective Equipment (PPE)
+•
+•
+•
+•
+
+Define what is Personal protective equipment PPE.
+Gown, Surgical mask, Respirator N95 mask, Goggles, Face shield, Gloves.
+Explain use Indications.
+Explain and demonstrate proper donning.
+
+15| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+• Explain and demonstrate proper doffing.
+• Explain and demonstrate correct disposal.
+• Ask the participant to demonstrate correct PPE donning and doffing including
+sequence and disposal.
+• The trainer corrects any mistakes during demonstration and ask the participant to
+repeat several times until he/she apply the correct practice.
+3- Spill Kit
+•
+•
+•
+•
+•
+•
+
+Explain the causes of biological spills in health care setting.
+The trainer explains the difference between types of spill kits.
+Explain the components of biological spill kits.
+Explain the types of PPE used in management of spills.
+Demonstrate spill kits technique.
+Ask the participant (ONLY FOR NON-PHYSICIAN) to demonstrate management of spills
+and correct any mistakes during demonstration.
+
+4- Needle Stick Injury (NSI)
+• Define what is needle stick injury and possible causes in health care setting.
+• Explain the immediate measures for management of NSI according to the MOH or
+health facility’ policy.
+• Explain safe injection and how to prevent NSI.
+• Explain the reporting process of NSI according to the health facility' policy.
+• Explain the requirements for post exposure follow up according to the facility' policy
+and procedures.
+5- Transmission-Based Precautions:
+• Define what are Transmission-Based Precautions.
+• Define what are categories of Transmission-Based Precautions.
+• Explain the general instructions of isolation precautions for all health care workers,
+patients, and visitor.
+• Explain the general instructions for environmental cleaning and disinfection.
+• Explain patient-care equipment and instruments/devices uses for isolated patients.
+6- Fit Test
+• Explain fit test steps at the beginning of the session.
+
+16| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+• Fill the required forms (Medical Assessment form, Fit test Completion form for
+qualitative fit test only).
+• Teach participants the correct methods for putting on and taking off the N95
+respirator.
+7- Powered Air Purifying Respirator (PAPR):
+•
+•
+•
+•
+•
+•
+
+Define what is PAPR and indications of use.
+Demonstrate PAPR assembly and check for air flow and charging.
+Demonstrate the proper donning of the PAPR.
+Demonstrate the proper doffing of the PAPR and disassembly.
+Give instructions regarding cleaning and disinfections of the PAPR parts.
+The trainer should ask any non- fit participant to demonstrate correct PAPR donning
+and doffing and corrects any mistakes during demonstration.
+
+Components of BICSL Program
+A. Hand Hygiene (HH):
+
+Learning objectives:
+By the end of this component, the trainer should confirm that the trainee able to:
+•
+•
+•
+•
+
+Identify what is Hand Hygiene.
+Identify what is HH types and explain the difference between them.
+Mention the HH 5 moments.
+Demonstrate correct hand hygiene practices.
+
+i. Definition of Hand Hygiene:
+Clean hands are the single most important way in preventing spread of diseases and
+reducing the incidence of health care associated infections.
+ii. HH types:
+• Alcohol-based hand rub.
+• Hand washing with soap and water.
+• Surgical hand scrub.
+
+17| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Note:
+▪ Alcohol-based hand rub is preferred over soap and water in most clinical
+situations because it (see Figure 1):
+- Is more effective than soap at killing potentially deadly germs on hands.
+- Requires less time.
+- Accessible than handwashing sinks.
+- Reduce bacterial counts on hands, and produces less irritation and
+dryness than soap and water.
+▪ Hand washing with soap and water is mandatory in the following
+situations:
+- When the hands are visibly soiled
+- When caring for patients known or suspected to have Spore-Forming
+Pathogens such as Clostridium Difficile.
+
+Good
+
+Better
+
+Plain soap
+
+Antimicrobial
+soap
+
+Best
+
+Alcohol-based hand
+rub
+
+Figure 1: Efficacy of hand hygiene preparations in killing bacteria
+
+18| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+iii. Indications for Hand hygiene:
+-
+
+Five Moments of Hand Hygiene (see Figure 2):
+Moment 1: Before touching the patient.
+Why?
+To protect the patient against colonization and, in some cases, against exogenous
+infection, by harmful germs carried on your hands.
+When?
+Clean your hands before touching a patient when approaching him/her.
+Examples of Moment 1:
+A. Before assisting a patient in personal care activities: to move, to take a bath, to
+eat, to get dressed, etc...
+B. Before delivering care and other non-invasive treatment: applying oxygen
+mask, giving a massage.
+C. Before performing a physical non-invasive examination: taking pulse, blood
+pressure, chest auscultation, recording ECG.
+Moment 2: Before clean/aseptic procedures.
+Why?
+To protect the patient against infection with harmful germs, including his/her own
+germs, entering his/her body.
+When?
+Clean your hands immediately before accessing a critical site with infectious risk for
+the patient (e.g. a mucous membrane, non-intact skin, an invasive medical device)
+Examples of Moment 2:
+A. Before dressing a wound.
+B. Before inserting an invasive medical device (nasal cannula, nasogastric tube,
+endotracheal tube, urinary probe, percutaneous catheter, drainage).
+Moment 3: After body fluid exposure/risk.
+Why?
+To protect you from colonization or infection with patient’s harmful germs and to
+protect the health-care environment from germ spread.
+
+19| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+When?
+Clean your hands as soon as the task involving an exposure risk to body fluids has
+ended (and after glove removal).
+Examples of Moment 3:
+A. After contact with a mucous membrane and non-intact skin.
+B. After a percutaneous injection or puncture; after inserting an invasive medical
+device (vascular access, catheter, tube, drain, etc.); after disrupting and opening
+an invasive circuit.
+C. After removing an invasive medical device.
+D. After removing any form of material offering protection (napkin, dressing, gauze,
+sanitary towel, etc.).
+Moment 4: After touching a patient.
+Why?
+To protect you from colonization with patient germs and to protect the health-care
+environment from germ spread.
+When?
+Clean your hands when leaving the patient’s side, after having touched the patient.
+Examples of Moment 4:
+A. After shaking hands, stroking a child’s forehead
+B. After you have assisted the patient in personal care activities: to move, to bath,
+to eat, to dress, etc.
+C. After delivering care and other non-invasive treatment: changing bed linen as the
+patient is in, applying oxygen mask, giving a massage.
+D. After performing a physical non-invasive examination: taking pulse, blood
+pressure, chest auscultation, recording ECG.
+Moment 5: After touching patient surroundings.
+Why?
+To protect you from colonization with patient germs that may be present on
+surfaces / objects in patient surroundings and to protect the health-care
+environment against germ spread
+
+20| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+When?
+Clean your hands after touching any object or furniture when living the patient
+surroundings, without having touched the patient.
+Examples of Moment 5:
+This Moment 5 applies in the following situations if they correspond to the last
+contact with the patient surroundings, without having touched the patient:
+A. After an activity involving physical contact with the patients' immediate
+environment: changing bed linen with the patient out of the bed, holding a bed
+trail, clearing a bedside table.
+B. After a care activity: adjusting perfusion speed, clearing a monitoring alarm
+C. After other contacts with surfaces or inanimate objects.
+-
+
+Other Opportunities for Hand Hygiene:
+1. Moving from a contaminated body site to another body site during care of the same
+patient.
+2. Before start and finishing work shift.
+3. Before entering and leaving patient room.
+4. Before applying or removing Personal Protective Equipment (PPE).
+5. After handling contaminated waste.
+6. When preparing or handling food, drinks or medication for patient.
+7. Whenever hands are visibly soiled.
+
+21| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Figure 2: Five moments of hand hygiene (WHO, 2009c).
+iv. HH technique and duration:
+▪ Alcohol-based hand rubs:
+Technique (see Figure 3):
+a. Fill the palm of your hand with sanitizer covering the entire surface
+b. Rub palms together
+c. Rub the back of your left hand with your right hand, interlacing fingers, then vice
+versa
+d. Rub the palms of your hands together, interlacing fingers
+e. Backs of fingers with opposing palms, fingers interlocked
+f. Rotational rubbing of left thumb, then right
+
+22| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+g. Rotational rubbing, backwards and forwards with clasped fingers of right hand in
+left palm and vice versa
+h. Your hands are clean once they are dry.
+Duration:
+20-30 Sec.
+
+Figure 3: Technique of Hand Rubbing (WHO, 2009a)
+23| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+▪ Hand Washing with the soap and water:
+Technique (see Figure 4):
+a. Wet hands with water;
+b. Apply enough soap to cover Rub hands palm to palm; all hand surfaces
+c. Right palm over left dorsum with interlaced fingers and vice versa
+d. Palm to palm with fingers interlaced
+e. Backs of fingers to opposing palms with fingers interlocked;
+f. Rotational rubbing of left thumb clasped in right palm and vice versa
+g. Rotational rubbing, backwards and forwards with clasped fingers of right hand in
+left palm and vice versa
+h. Rinse hands with water
+i. Dry hands thoroughly
+j. Use towel to turn off faucet
+k. Your hands are now safe. with a single use towel
+l. Rotational rubbing, backwards and forwards with clasped fingers of right hand in
+left palm and vice versa
+m. Your hands are clean once they are dry
+Duration:
+40-60 Sec.
+
+Note:
+In order to ensure effective hand hygiene practices:
+- You should use the appropriate HH products with appropriate technique
+and duration.
+- Fingernails should be kept short.
+- Artificial nails or nail enhancements should be avoided.
+- Wrist and hand jewelry should be avoided
+- Cuts and abrasions should be covered with a waterproof dressing.
+
+24| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Figure 4: Technique of Hand Washing with soap and water (WHO, 2009b)
+25| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+B. Personal Protective Equipment (PPE).
+
+Learning objectives:
+By the end of this component, the trainer should confirm that the trainee is able to:
+• Identify which is the PPE
+• Identify the different types of PPE types and indications of use for each type.
+• Demonstrate PPE correct sequences and techniques for donning and doffing of PPE.
+• Identify the correct PPE disposal.
+• Identify the safe principles of extended and re-use of N95 respirator.
+
+i. Definition of Personal Protective Equipment (PPE):
+“Specialized clothing or equipment worn by an employee for protection against infectious
+materials” (OSHA, 2014).
+ii. Type of PPE Used in Healthcare Setting
+a. Gowns:
+General indications for use of gowns:
+a. Protect from the contamination of clothing with potentially infectious material.
+b. Gowns should be worn as part of Standards Precautions or Contact Precautions.
+Types:
+a. Clean /Isolation gown: used for isolation.
+b. Sterile gown: used for performing invasive procedures, such as inserting a central
+line.
+
+b. Face/Surgical Mask
+Indications:
+a. Surgical masks: protect nose and mouth from exposure to respiratory secretions
+and sprays of blood or body fluids.
+b. Surgical masks should be worn as part of Standard Precautions or Droplet
+Precautions.
+
+26| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+c. Filtering Face piece Respirators
+Indications:
+a. N95 respirators reduce the wearer’s exposure to airborne particles, from small
+particle aerosols to large droplets. These respirators filter out at least 95% of very
+small (0.3 micron) particles.
+b. Respirators should be worn as part of Airborne Precautions.
+Note:
+- Not everyone is able to wear a respirator due to medical conditions that
+may be made worse when breathing through a respirator. Before using a
+respirator or getting fit-tested, workers must have a medical evaluation to
+make sure that they are able to wear a respirator safely (see Appendix 3)
+for medical evaluation form)
+
+Instructions for N95 respirator use:
+a. Fit testing must be done before using a respirator in the workplace.
+b. Achieving an adequate seal to the face is essential. Conduct a user seal check each
+time the respirator is used.
+Remember:
+▪ User Seal Checking (formerly known as Fit Check):
+A simple procedure intended to help the wearer verify that he/she
+has properly put on the respirator. To seal check a respirator, the
+wearer should forcefully inhale and exhale several times. The
+respirator should collapse slightly upon inhaling and expand upon
+exhaling. It should be completed each time the respirator is donned
+and is only applicable when a respirator has already been successfully
+fit tested on the individual (see Figure 5).
+
+c. When properly fitted and worn, minimal leakage occurs around edges of the
+respirator when the user inhales.
+
+27| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Figure 5: Technique of Seal Checking (CDC, 2010)
+
+28| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+General instructions:
+- Clean hands with soap and water or an alcohol-based hand sanitizer before and
+after touching or adjusting the respirator.
+- Discard N95 respirators following use during aerosol generating procedures.
+- Discard N95 respirators contaminated with blood, respiratory or nasal secretions,
+or other bodily fluids from patients.
+- Discard N95 respirators following close contact with, or exit from, the care area of
+any patient co-infected with an infectious disease requiring contact precautions.
+- Consider use a disposable face shield over an N95 respirator and/or other steps
+(e.g., masking patients, use of engineering controls) to reduce surface
+contamination.
+d. Goggles/Face shields:
+Indications:
+- Goggles:
+Protect only eyes from splashes of blood or body fluids.
+- Face shields:
+Protect face, nose, mouth, and eyes when there is a risk of exposure to splashes
+and body fluids.
+Instructions for use of Goggles/Face shields:
+a) Eye protection should be removed and reprocessed if it becomes visibly soiled or
+difficult to see through.
+b) If a disposable face shield is reprocessed, it should be dedicated to one HCW.
+c) Eye protection should be discarded if damaged (e.g., face shield can no longer
+fasten securely to the provider, if visibility is obscured and reprocessing does not
+restore visibility).
+d) HCW should take care not to touch their eye protection. If they touch or adjust it,
+they must immediately perform hand hygiene.
+e. Gloves:
+Types:
+- Sterile:
+Mostly used for surgery they are disposable, sterile, and individually wrapped
+items.
+- Non-sterile:
+
+29| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Disposable single use gloves (e.g., latex gloves) and usually not individually
+wrapped. They are used to protect against direct exposure to blood or other body
+fluids and prior to contact with contaminated equipment or surfaces.
+
+Note:
+- According to U.S. Food and Drug Administration 2016, Powdered medical
+gloves should not be used because these products pres
+(Content truncated due to size limit. Use page ranges or line ranges to read remaining content)
